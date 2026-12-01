@@ -1,0 +1,2642 @@
+{
+  "note": "Reference export of the NEVERA CCTV network (simulated demo data).",
+  "zones": [
+    {
+      "no": 1,
+      "code": "ENT",
+      "name": "Entertainment Park",
+      "color": "#E15BFF",
+      "cameras": 16
+    },
+    {
+      "no": 2,
+      "code": "HTL",
+      "name": "Luxury Hotels & Resorts",
+      "color": "#FFC24A",
+      "cameras": 14
+    },
+    {
+      "no": 3,
+      "code": "CNV",
+      "name": "Conference & Convention Center",
+      "color": "#4CB8FF",
+      "cameras": 12
+    },
+    {
+      "no": 4,
+      "code": "MED",
+      "name": "Media Production City",
+      "color": "#34E0B5",
+      "cameras": 12
+    },
+    {
+      "no": 5,
+      "code": "RTL",
+      "name": "Retail & Dining District",
+      "color": "#FF9F43",
+      "cameras": 14
+    },
+    {
+      "no": 6,
+      "code": "EXH",
+      "name": "Exhibition Center",
+      "color": "#A78BFF",
+      "cameras": 12
+    },
+    {
+      "no": 7,
+      "code": "RES",
+      "name": "Residential & VIP Zone",
+      "color": "#C8F04E",
+      "cameras": 16
+    },
+    {
+      "no": 8,
+      "code": "SPT",
+      "name": "Sports & Leisure Complex",
+      "color": "#4BE383",
+      "cameras": 16
+    },
+    {
+      "no": 9,
+      "code": "LAG",
+      "name": "Central Lagoon",
+      "color": "#5FE6F2",
+      "cameras": 8
+    },
+    {
+      "no": 10,
+      "code": "GTE",
+      "name": "Main Gates & Perimeter Roads",
+      "color": "#6FA8FF",
+      "cameras": 15
+    }
+  ],
+  "cameras": [
+    {
+      "id": "CAM-ENT-01",
+      "zone": "Entertainment Park",
+      "zoneCode": "ENT",
+      "name": "Main gate turnstiles",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.1.20",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 4511,
+      "latencyMs": 91,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/entertainment-park-01.webp",
+      "mapPosition": {
+        "x": 698,
+        "y": 204
+      }
+    },
+    {
+      "id": "CAM-ENT-02",
+      "zone": "Entertainment Park",
+      "zoneCode": "ENT",
+      "name": "Sky Wheel queue",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.1.21",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 4811,
+      "latencyMs": 84,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/entertainment-park-02.webp",
+      "mapPosition": {
+        "x": 584,
+        "y": 215
+      }
+    },
+    {
+      "id": "CAM-ENT-03",
+      "zone": "Entertainment Park",
+      "zoneCode": "ENT",
+      "name": "Roller coaster platform",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.1.22",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 4810,
+      "latencyMs": 138,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/entertainment-park-03.webp",
+      "mapPosition": {
+        "x": 749,
+        "y": 231
+      }
+    },
+    {
+      "id": "CAM-ENT-04",
+      "zone": "Entertainment Park",
+      "zoneCode": "ENT",
+      "name": "Carousel plaza",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.1.23",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 6865,
+      "latencyMs": 88,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/entertainment-park-01.webp",
+      "mapPosition": {
+        "x": 523,
+        "y": 238
+      }
+    },
+    {
+      "id": "CAM-ENT-05",
+      "zone": "Entertainment Park",
+      "zoneCode": "ENT",
+      "name": "Food & vendor street",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.1.24",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 9341,
+      "latencyMs": 73,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/entertainment-park-02.webp",
+      "mapPosition": {
+        "x": 628,
+        "y": 249
+      }
+    },
+    {
+      "id": "CAM-ENT-06",
+      "zone": "Entertainment Park",
+      "zoneCode": "ENT",
+      "name": "Family zone",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.1.25",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 7560,
+      "latencyMs": 98,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/entertainment-park-03.webp",
+      "mapPosition": {
+        "x": 695,
+        "y": 255
+      }
+    },
+    {
+      "id": "CAM-ENT-07",
+      "zone": "Entertainment Park",
+      "zoneCode": "ENT",
+      "name": "Arcade hall entrance",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.1.26",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 6451,
+      "latencyMs": 109,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/entertainment-park-01.webp",
+      "mapPosition": {
+        "x": 468,
+        "y": 278
+      }
+    },
+    {
+      "id": "CAM-ENT-08",
+      "zone": "Entertainment Park",
+      "zoneCode": "ENT",
+      "name": "Lakeside promenade",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.1.27",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 8356,
+      "latencyMs": 117,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/entertainment-park-02.webp",
+      "mapPosition": {
+        "x": 367,
+        "y": 295
+      }
+    },
+    {
+      "id": "CAM-ENT-09",
+      "zone": "Entertainment Park",
+      "zoneCode": "ENT",
+      "name": "Ride maintenance yard",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.1.28",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 4249,
+      "latencyMs": 149,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/entertainment-park-03.webp",
+      "mapPosition": {
+        "x": 647,
+        "y": 298
+      }
+    },
+    {
+      "id": "CAM-ENT-10",
+      "zone": "Entertainment Park",
+      "zoneCode": "ENT",
+      "name": "Show stage",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.1.29",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 5807,
+      "latencyMs": 127,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/entertainment-park-01.webp",
+      "mapPosition": {
+        "x": 752,
+        "y": 302
+      }
+    },
+    {
+      "id": "CAM-ENT-11",
+      "zone": "Entertainment Park",
+      "zoneCode": "ENT",
+      "name": "First-aid point",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.1.30",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 6987,
+      "latencyMs": 135,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/entertainment-park-02.webp",
+      "mapPosition": {
+        "x": 815,
+        "y": 326
+      }
+    },
+    {
+      "id": "CAM-ENT-12",
+      "zone": "Entertainment Park",
+      "zoneCode": "ENT",
+      "name": "Ticket office",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.1.31",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 5597,
+      "latencyMs": 120,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/entertainment-park-03.webp",
+      "mapPosition": {
+        "x": 551,
+        "y": 331
+      }
+    },
+    {
+      "id": "CAM-ENT-13",
+      "zone": "Entertainment Park",
+      "zoneCode": "ENT",
+      "name": "Exit plaza",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.1.32",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 4897,
+      "latencyMs": 106,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/entertainment-park-01.webp",
+      "mapPosition": {
+        "x": 333,
+        "y": 336
+      }
+    },
+    {
+      "id": "CAM-ENT-14",
+      "zone": "Entertainment Park",
+      "zoneCode": "ENT",
+      "name": "Splash zone",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.1.33",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 9211,
+      "latencyMs": 92,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/entertainment-park-02.webp",
+      "mapPosition": {
+        "x": 431,
+        "y": 356
+      }
+    },
+    {
+      "id": "CAM-ENT-15",
+      "zone": "Entertainment Park",
+      "zoneCode": "ENT",
+      "name": "P4 parking entry",
+      "type": "Fisheye 360",
+      "status": "Online",
+      "ip": "10.40.1.34",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 9160,
+      "latencyMs": 63,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/entertainment-park-03.webp",
+      "mapPosition": {
+        "x": 494,
+        "y": 357
+      }
+    },
+    {
+      "id": "CAM-ENT-16",
+      "zone": "Entertainment Park",
+      "zoneCode": "ENT",
+      "name": "Service road",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.1.35",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 4161,
+      "latencyMs": 135,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/entertainment-park-01.webp",
+      "mapPosition": {
+        "x": 654,
+        "y": 366
+      }
+    },
+    {
+      "id": "CAM-HTL-01",
+      "zone": "Luxury Hotels & Resorts",
+      "zoneCode": "HTL",
+      "name": "Grand Palace porte-cochère",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.2.20",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 4186,
+      "latencyMs": 145,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/hotels-resorts-01.webp",
+      "mapPosition": {
+        "x": 909,
+        "y": 184
+      }
+    },
+    {
+      "id": "CAM-HTL-02",
+      "zone": "Luxury Hotels & Resorts",
+      "zoneCode": "HTL",
+      "name": "Grand Palace lobby",
+      "type": "Fisheye 360",
+      "status": "Online",
+      "ip": "10.40.2.21",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 4524,
+      "latencyMs": 126,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/hotels-resorts-02.webp",
+      "mapPosition": {
+        "x": 796,
+        "y": 187
+      }
+    },
+    {
+      "id": "CAM-HTL-03",
+      "zone": "Luxury Hotels & Resorts",
+      "zoneCode": "HTL",
+      "name": "Pool deck",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.2.22",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 5245,
+      "latencyMs": 62,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/hotels-resorts-03.webp",
+      "mapPosition": {
+        "x": 956,
+        "y": 187
+      }
+    },
+    {
+      "id": "CAM-HTL-04",
+      "zone": "Luxury Hotels & Resorts",
+      "zoneCode": "HTL",
+      "name": "Fountain terrace",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.2.23",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 8011,
+      "latencyMs": 98,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/hotels-resorts-01.webp",
+      "mapPosition": {
+        "x": 1014,
+        "y": 204
+      }
+    },
+    {
+      "id": "CAM-HTL-05",
+      "zone": "Luxury Hotels & Resorts",
+      "zoneCode": "HTL",
+      "name": "Walkways & bridges",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.2.24",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 6627,
+      "latencyMs": 140,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/hotels-resorts-02.webp",
+      "mapPosition": {
+        "x": 838,
+        "y": 206
+      }
+    },
+    {
+      "id": "CAM-HTL-06",
+      "zone": "Luxury Hotels & Resorts",
+      "zoneCode": "HTL",
+      "name": "Ra Terrace restaurant",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.2.25",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 3557,
+      "latencyMs": 124,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/hotels-resorts-03.webp",
+      "mapPosition": {
+        "x": 881,
+        "y": 234
+      }
+    },
+    {
+      "id": "CAM-HTL-07",
+      "zone": "Luxury Hotels & Resorts",
+      "zoneCode": "HTL",
+      "name": "Sunset Rooftop",
+      "type": "Fisheye 360",
+      "status": "Online",
+      "ip": "10.40.2.26",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 7934,
+      "latencyMs": 112,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/hotels-resorts-01.webp",
+      "mapPosition": {
+        "x": 985,
+        "y": 235
+      }
+    },
+    {
+      "id": "CAM-HTL-08",
+      "zone": "Luxury Hotels & Resorts",
+      "zoneCode": "HTL",
+      "name": "Nile Crown arrival",
+      "type": "Fisheye 360",
+      "status": "Online",
+      "ip": "10.40.2.27",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 8993,
+      "latencyMs": 146,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/hotels-resorts-02.webp",
+      "mapPosition": {
+        "x": 1075,
+        "y": 235
+      }
+    },
+    {
+      "id": "CAM-HTL-09",
+      "zone": "Luxury Hotels & Resorts",
+      "zoneCode": "HTL",
+      "name": "Spa entrance",
+      "type": "Fisheye 360",
+      "status": "Online",
+      "ip": "10.40.2.28",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 4621,
+      "latencyMs": 105,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/hotels-resorts-03.webp",
+      "mapPosition": {
+        "x": 918,
+        "y": 252
+      }
+    },
+    {
+      "id": "CAM-HTL-10",
+      "zone": "Luxury Hotels & Resorts",
+      "zoneCode": "HTL",
+      "name": "Service yard",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.2.29",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 5914,
+      "latencyMs": 93,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/hotels-resorts-01.webp",
+      "mapPosition": {
+        "x": 849,
+        "y": 273
+      }
+    },
+    {
+      "id": "CAM-HTL-11",
+      "zone": "Luxury Hotels & Resorts",
+      "zoneCode": "HTL",
+      "name": "Staff entrance",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.2.30",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 4400,
+      "latencyMs": 111,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/hotels-resorts-02.webp",
+      "mapPosition": {
+        "x": 933,
+        "y": 288
+      }
+    },
+    {
+      "id": "CAM-HTL-12",
+      "zone": "Luxury Hotels & Resorts",
+      "zoneCode": "HTL",
+      "name": "Guest parking",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.2.31",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 4197,
+      "latencyMs": 69,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/hotels-resorts-03.webp",
+      "mapPosition": {
+        "x": 1014,
+        "y": 298
+      }
+    },
+    {
+      "id": "CAM-HTL-13",
+      "zone": "Luxury Hotels & Resorts",
+      "zoneCode": "HTL",
+      "name": "Garden promenade",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.2.32",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 8008,
+      "latencyMs": 127,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/hotels-resorts-01.webp",
+      "mapPosition": {
+        "x": 871,
+        "y": 310
+      }
+    },
+    {
+      "id": "CAM-HTL-14",
+      "zone": "Luxury Hotels & Resorts",
+      "zoneCode": "HTL",
+      "name": "Horizon Suites entrance",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.2.33",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 7973,
+      "latencyMs": 146,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/hotels-resorts-02.webp",
+      "mapPosition": {
+        "x": 961,
+        "y": 315
+      }
+    },
+    {
+      "id": "CAM-CNV-01",
+      "zone": "Conference & Convention Center",
+      "zoneCode": "CNV",
+      "name": "Main forecourt",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.3.20",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 7550,
+      "latencyMs": 95,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/conference-center-01.webp",
+      "mapPosition": {
+        "x": 1177,
+        "y": 204
+      }
+    },
+    {
+      "id": "CAM-CNV-02",
+      "zone": "Conference & Convention Center",
+      "zoneCode": "CNV",
+      "name": "Flag plaza",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.3.21",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 4864,
+      "latencyMs": 144,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/conference-center-02.webp",
+      "mapPosition": {
+        "x": 1274,
+        "y": 230
+      }
+    },
+    {
+      "id": "CAM-CNV-03",
+      "zone": "Conference & Convention Center",
+      "zoneCode": "CNV",
+      "name": "Arrival drop-off",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.3.22",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 5241,
+      "latencyMs": 86,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/conference-center-01.webp",
+      "mapPosition": {
+        "x": 1140,
+        "y": 244
+      }
+    },
+    {
+      "id": "CAM-CNV-04",
+      "zone": "Conference & Convention Center",
+      "zoneCode": "CNV",
+      "name": "Coach bay",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.3.23",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 5697,
+      "latencyMs": 120,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/conference-center-02.webp",
+      "mapPosition": {
+        "x": 1212,
+        "y": 253
+      }
+    },
+    {
+      "id": "CAM-CNV-05",
+      "zone": "Conference & Convention Center",
+      "zoneCode": "CNV",
+      "name": "Interior mall atrium",
+      "type": "Fisheye 360",
+      "status": "Online",
+      "ip": "10.40.3.24",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 3914,
+      "latencyMs": 149,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/conference-center-01.webp",
+      "mapPosition": {
+        "x": 1346,
+        "y": 271
+      }
+    },
+    {
+      "id": "CAM-CNV-06",
+      "zone": "Conference & Convention Center",
+      "zoneCode": "CNV",
+      "name": "Hall A doors",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.3.25",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 7148,
+      "latencyMs": 82,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/conference-center-02.webp",
+      "mapPosition": {
+        "x": 1164,
+        "y": 283
+      }
+    },
+    {
+      "id": "CAM-CNV-07",
+      "zone": "Conference & Convention Center",
+      "zoneCode": "CNV",
+      "name": "Registration hall",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.3.26",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 7605,
+      "latencyMs": 108,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/conference-center-01.webp",
+      "mapPosition": {
+        "x": 1392,
+        "y": 291
+      }
+    },
+    {
+      "id": "CAM-CNV-08",
+      "zone": "Conference & Convention Center",
+      "zoneCode": "CNV",
+      "name": "Escalator core",
+      "type": "Fisheye 360",
+      "status": "Online",
+      "ip": "10.40.3.27",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 9369,
+      "latencyMs": 62,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/conference-center-02.webp",
+      "mapPosition": {
+        "x": 1094,
+        "y": 300
+      }
+    },
+    {
+      "id": "CAM-CNV-09",
+      "zone": "Conference & Convention Center",
+      "zoneCode": "CNV",
+      "name": "VIP entrance",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.3.28",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 5060,
+      "latencyMs": 106,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/conference-center-01.webp",
+      "mapPosition": {
+        "x": 1199,
+        "y": 315
+      }
+    },
+    {
+      "id": "CAM-CNV-10",
+      "zone": "Conference & Convention Center",
+      "zoneCode": "CNV",
+      "name": "P3 car park",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.3.29",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 4971,
+      "latencyMs": 124,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/conference-center-02.webp",
+      "mapPosition": {
+        "x": 1277,
+        "y": 318
+      }
+    },
+    {
+      "id": "CAM-CNV-11",
+      "zone": "Conference & Convention Center",
+      "zoneCode": "CNV",
+      "name": "Loading dock",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.3.30",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 8491,
+      "latencyMs": 75,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/conference-center-01.webp",
+      "mapPosition": {
+        "x": 1328,
+        "y": 322
+      }
+    },
+    {
+      "id": "CAM-CNV-12",
+      "zone": "Conference & Convention Center",
+      "zoneCode": "CNV",
+      "name": "Service corridor",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.3.31",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 3807,
+      "latencyMs": 96,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/conference-center-02.webp",
+      "mapPosition": {
+        "x": 1163,
+        "y": 346
+      }
+    },
+    {
+      "id": "CAM-MED-01",
+      "zone": "Media Production City",
+      "zoneCode": "MED",
+      "name": "Studio 1 entrance",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.4.20",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 7246,
+      "latencyMs": 95,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/media-city-01.webp",
+      "mapPosition": {
+        "x": 1425,
+        "y": 357
+      }
+    },
+    {
+      "id": "CAM-MED-02",
+      "zone": "Media Production City",
+      "zoneCode": "MED",
+      "name": "Studio 2 backlot",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.4.21",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 8180,
+      "latencyMs": 66,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/media-city-02.webp",
+      "mapPosition": {
+        "x": 1382,
+        "y": 393
+      }
+    },
+    {
+      "id": "CAM-MED-03",
+      "zone": "Media Production City",
+      "zoneCode": "MED",
+      "name": "Outdoor set — street",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.4.22",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 6620,
+      "latencyMs": 139,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/media-city-01.webp",
+      "mapPosition": {
+        "x": 1296,
+        "y": 412
+      }
+    },
+    {
+      "id": "CAM-MED-04",
+      "zone": "Media Production City",
+      "zoneCode": "MED",
+      "name": "Studio A",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.4.23",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 6963,
+      "latencyMs": 60,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/media-city-02.webp",
+      "mapPosition": {
+        "x": 1225,
+        "y": 418
+      }
+    },
+    {
+      "id": "CAM-MED-05",
+      "zone": "Media Production City",
+      "zoneCode": "MED",
+      "name": "Broadcast truck bay",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.4.24",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 6005,
+      "latencyMs": 109,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/media-city-01.webp",
+      "mapPosition": {
+        "x": 1474,
+        "y": 426
+      }
+    },
+    {
+      "id": "CAM-MED-06",
+      "zone": "Media Production City",
+      "zoneCode": "MED",
+      "name": "Main gate barrier",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.4.25",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 4945,
+      "latencyMs": 61,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/media-city-02.webp",
+      "mapPosition": {
+        "x": 1341,
+        "y": 448
+      }
+    },
+    {
+      "id": "CAM-MED-07",
+      "zone": "Media Production City",
+      "zoneCode": "MED",
+      "name": "Crew parking",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.4.26",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 7418,
+      "latencyMs": 128,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/media-city-01.webp",
+      "mapPosition": {
+        "x": 1400,
+        "y": 451
+      }
+    },
+    {
+      "id": "CAM-MED-08",
+      "zone": "Media Production City",
+      "zoneCode": "MED",
+      "name": "Equipment yard",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.4.27",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 6858,
+      "latencyMs": 96,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/media-city-02.webp",
+      "mapPosition": {
+        "x": 1537,
+        "y": 490
+      }
+    },
+    {
+      "id": "CAM-MED-09",
+      "zone": "Media Production City",
+      "zoneCode": "MED",
+      "name": "Satellite uplink",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.4.28",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 6946,
+      "latencyMs": 129,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/media-city-01.webp",
+      "mapPosition": {
+        "x": 1257,
+        "y": 497
+      }
+    },
+    {
+      "id": "CAM-MED-10",
+      "zone": "Media Production City",
+      "zoneCode": "MED",
+      "name": "Production offices",
+      "type": "Fisheye 360",
+      "status": "Online",
+      "ip": "10.40.4.29",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 6551,
+      "latencyMs": 76,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/media-city-02.webp",
+      "mapPosition": {
+        "x": 1330,
+        "y": 506
+      }
+    },
+    {
+      "id": "CAM-MED-11",
+      "zone": "Media Production City",
+      "zoneCode": "MED",
+      "name": "Set construction shop",
+      "type": "Fisheye 360",
+      "status": "Online",
+      "ip": "10.40.4.30",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 7957,
+      "latencyMs": 111,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/media-city-01.webp",
+      "mapPosition": {
+        "x": 1452,
+        "y": 516
+      }
+    },
+    {
+      "id": "CAM-MED-12",
+      "zone": "Media Production City",
+      "zoneCode": "MED",
+      "name": "Back gate",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.4.31",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 8848,
+      "latencyMs": 107,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/media-city-02.webp",
+      "mapPosition": {
+        "x": 1543,
+        "y": 556
+      }
+    },
+    {
+      "id": "CAM-RTL-01",
+      "zone": "Retail & Dining District",
+      "zoneCode": "RTL",
+      "name": "Central promenade",
+      "type": "Fisheye 360",
+      "status": "Online",
+      "ip": "10.40.5.20",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 5327,
+      "latencyMs": 82,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/retail-dining-01.webp",
+      "mapPosition": {
+        "x": 448,
+        "y": 378
+      }
+    },
+    {
+      "id": "CAM-RTL-02",
+      "zone": "Retail & Dining District",
+      "zoneCode": "RTL",
+      "name": "South Plaza",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.5.21",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 8128,
+      "latencyMs": 123,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/retail-dining-02.webp",
+      "mapPosition": {
+        "x": 325,
+        "y": 388
+      }
+    },
+    {
+      "id": "CAM-RTL-03",
+      "zone": "Retail & Dining District",
+      "zoneCode": "RTL",
+      "name": "Fountain court",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.5.22",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 7230,
+      "latencyMs": 81,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/retail-dining-01.webp",
+      "mapPosition": {
+        "x": 654,
+        "y": 389
+      }
+    },
+    {
+      "id": "CAM-RTL-04",
+      "zone": "Retail & Dining District",
+      "zoneCode": "RTL",
+      "name": "The Gallery arcade",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.5.23",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 8343,
+      "latencyMs": 139,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/retail-dining-02.webp",
+      "mapPosition": {
+        "x": 531,
+        "y": 402
+      }
+    },
+    {
+      "id": "CAM-RTL-05",
+      "zone": "Retail & Dining District",
+      "zoneCode": "RTL",
+      "name": "Bistro terrace",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.5.24",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 7425,
+      "latencyMs": 63,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/retail-dining-01.webp",
+      "mapPosition": {
+        "x": 382,
+        "y": 412
+      }
+    },
+    {
+      "id": "CAM-RTL-06",
+      "zone": "Retail & Dining District",
+      "zoneCode": "RTL",
+      "name": "Coffee corner",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.5.25",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 3809,
+      "latencyMs": 67,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/retail-dining-02.webp",
+      "mapPosition": {
+        "x": 339,
+        "y": 443
+      }
+    },
+    {
+      "id": "CAM-RTL-07",
+      "zone": "Retail & Dining District",
+      "zoneCode": "RTL",
+      "name": "Fashion arcade",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.5.26",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 5739,
+      "latencyMs": 88,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/retail-dining-01.webp",
+      "mapPosition": {
+        "x": 559,
+        "y": 445
+      }
+    },
+    {
+      "id": "CAM-RTL-08",
+      "zone": "Retail & Dining District",
+      "zoneCode": "RTL",
+      "name": "Escalator ES-04",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.5.27",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 7469,
+      "latencyMs": 79,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/retail-dining-02.webp",
+      "mapPosition": {
+        "x": 414,
+        "y": 450
+      }
+    },
+    {
+      "id": "CAM-RTL-09",
+      "zone": "Retail & Dining District",
+      "zoneCode": "RTL",
+      "name": "Food hall",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.5.28",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 6185,
+      "latencyMs": 135,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/retail-dining-01.webp",
+      "mapPosition": {
+        "x": 508,
+        "y": 451
+      }
+    },
+    {
+      "id": "CAM-RTL-10",
+      "zone": "Retail & Dining District",
+      "zoneCode": "RTL",
+      "name": "Upper deck",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.5.29",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 4487,
+      "latencyMs": 127,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/retail-dining-02.webp",
+      "mapPosition": {
+        "x": 716,
+        "y": 451
+      }
+    },
+    {
+      "id": "CAM-RTL-11",
+      "zone": "Retail & Dining District",
+      "zoneCode": "RTL",
+      "name": "Loading bay",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.5.30",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 7376,
+      "latencyMs": 104,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/retail-dining-01.webp",
+      "mapPosition": {
+        "x": 607,
+        "y": 473
+      }
+    },
+    {
+      "id": "CAM-RTL-12",
+      "zone": "Retail & Dining District",
+      "zoneCode": "RTL",
+      "name": "Taxi rank",
+      "type": "Fisheye 360",
+      "status": "Online",
+      "ip": "10.40.5.31",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 8671,
+      "latencyMs": 93,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/retail-dining-02.webp",
+      "mapPosition": {
+        "x": 451,
+        "y": 479
+      }
+    },
+    {
+      "id": "CAM-RTL-13",
+      "zone": "Retail & Dining District",
+      "zoneCode": "RTL",
+      "name": "P1 parking link",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.5.32",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 9156,
+      "latencyMs": 143,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/retail-dining-01.webp",
+      "mapPosition": {
+        "x": 656,
+        "y": 490
+      }
+    },
+    {
+      "id": "CAM-RTL-14",
+      "zone": "Retail & Dining District",
+      "zoneCode": "RTL",
+      "name": "Night market lane",
+      "type": "Fisheye 360",
+      "status": "Online",
+      "ip": "10.40.5.33",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 8737,
+      "latencyMs": 81,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/retail-dining-02.webp",
+      "mapPosition": {
+        "x": 709,
+        "y": 497
+      }
+    },
+    {
+      "id": "CAM-EXH-01",
+      "zone": "Exhibition Center",
+      "zoneCode": "EXH",
+      "name": "Main façade & forecourt",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.6.20",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 6790,
+      "latencyMs": 136,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/exhibition-center-01.webp",
+      "mapPosition": {
+        "x": 809,
+        "y": 470
+      }
+    },
+    {
+      "id": "CAM-EXH-02",
+      "zone": "Exhibition Center",
+      "zoneCode": "EXH",
+      "name": "Grand Hall 1",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.6.21",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 8024,
+      "latencyMs": 140,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/exhibition-center-02.webp",
+      "mapPosition": {
+        "x": 937,
+        "y": 478
+      }
+    },
+    {
+      "id": "CAM-EXH-03",
+      "zone": "Exhibition Center",
+      "zoneCode": "EXH",
+      "name": "Grand Hall 2",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.6.22",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 6249,
+      "latencyMs": 79,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/exhibition-center-01.webp",
+      "mapPosition": {
+        "x": 1035,
+        "y": 501
+      }
+    },
+    {
+      "id": "CAM-EXH-04",
+      "zone": "Exhibition Center",
+      "zoneCode": "EXH",
+      "name": "Foyer",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.6.23",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 6283,
+      "latencyMs": 60,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/exhibition-center-02.webp",
+      "mapPosition": {
+        "x": 687,
+        "y": 503
+      }
+    },
+    {
+      "id": "CAM-EXH-05",
+      "zone": "Exhibition Center",
+      "zoneCode": "EXH",
+      "name": "Taxi & coach drop-off",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.6.24",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 6948,
+      "latencyMs": 127,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/exhibition-center-01.webp",
+      "mapPosition": {
+        "x": 1124,
+        "y": 507
+      }
+    },
+    {
+      "id": "CAM-EXH-06",
+      "zone": "Exhibition Center",
+      "zoneCode": "EXH",
+      "name": "Exhibitor loading dock",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.6.25",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 5754,
+      "latencyMs": 146,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/exhibition-center-02.webp",
+      "mapPosition": {
+        "x": 764,
+        "y": 514
+      }
+    },
+    {
+      "id": "CAM-EXH-07",
+      "zone": "Exhibition Center",
+      "zoneCode": "EXH",
+      "name": "VIP lounge",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.6.26",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 7120,
+      "latencyMs": 64,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/exhibition-center-01.webp",
+      "mapPosition": {
+        "x": 998,
+        "y": 555
+      }
+    },
+    {
+      "id": "CAM-EXH-08",
+      "zone": "Exhibition Center",
+      "zoneCode": "EXH",
+      "name": "Registration",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.6.27",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 9410,
+      "latencyMs": 72,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/exhibition-center-02.webp",
+      "mapPosition": {
+        "x": 1105,
+        "y": 556
+      }
+    },
+    {
+      "id": "CAM-EXH-09",
+      "zone": "Exhibition Center",
+      "zoneCode": "EXH",
+      "name": "East plaza",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.6.28",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 5963,
+      "latencyMs": 99,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/exhibition-center-01.webp",
+      "mapPosition": {
+        "x": 1054,
+        "y": 574
+      }
+    },
+    {
+      "id": "CAM-EXH-10",
+      "zone": "Exhibition Center",
+      "zoneCode": "EXH",
+      "name": "Service road",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.6.29",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 7742,
+      "latencyMs": 116,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/exhibition-center-02.webp",
+      "mapPosition": {
+        "x": 802,
+        "y": 579
+      }
+    },
+    {
+      "id": "CAM-EXH-11",
+      "zone": "Exhibition Center",
+      "zoneCode": "EXH",
+      "name": "Visitor parking",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.6.30",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 4504,
+      "latencyMs": 73,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/exhibition-center-01.webp",
+      "mapPosition": {
+        "x": 878,
+        "y": 588
+      }
+    },
+    {
+      "id": "CAM-EXH-12",
+      "zone": "Exhibition Center",
+      "zoneCode": "EXH",
+      "name": "Roof plant (critical)",
+      "type": "Thermal",
+      "status": "Online",
+      "ip": "10.40.6.31",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 7597,
+      "latencyMs": 97,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/exhibition-center-02.webp",
+      "mapPosition": {
+        "x": 973,
+        "y": 603
+      }
+    },
+    {
+      "id": "CAM-RES-01",
+      "zone": "Residential & VIP Zone",
+      "zoneCode": "RES",
+      "name": "VIP gate barrier",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.7.20",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 6719,
+      "latencyMs": 88,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/residential-vip-01.webp",
+      "mapPosition": {
+        "x": 321,
+        "y": 494
+      }
+    },
+    {
+      "id": "CAM-RES-02",
+      "zone": "Residential & VIP Zone",
+      "zoneCode": "RES",
+      "name": "Gatehouse",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.7.21",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 9241,
+      "latencyMs": 104,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/residential-vip-02.webp",
+      "mapPosition": {
+        "x": 137,
+        "y": 495
+      }
+    },
+    {
+      "id": "CAM-RES-03",
+      "zone": "Residential & VIP Zone",
+      "zoneCode": "RES",
+      "name": "Main boulevard",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.7.22",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 7768,
+      "latencyMs": 124,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/residential-vip-01.webp",
+      "mapPosition": {
+        "x": 224,
+        "y": 502
+      }
+    },
+    {
+      "id": "CAM-RES-04",
+      "zone": "Residential & VIP Zone",
+      "zoneCode": "RES",
+      "name": "Fountain roundabout",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.7.23",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 9190,
+      "latencyMs": 119,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/residential-vip-02.webp",
+      "mapPosition": {
+        "x": 502,
+        "y": 535
+      }
+    },
+    {
+      "id": "CAM-RES-05",
+      "zone": "Residential & VIP Zone",
+      "zoneCode": "RES",
+      "name": "Children's park",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.7.24",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 6068,
+      "latencyMs": 61,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/residential-vip-01.webp",
+      "mapPosition": {
+        "x": 269,
+        "y": 547
+      }
+    },
+    {
+      "id": "CAM-RES-06",
+      "zone": "Residential & VIP Zone",
+      "zoneCode": "RES",
+      "name": "Villa street A",
+      "type": "Fisheye 360",
+      "status": "Online",
+      "ip": "10.40.7.25",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 8865,
+      "latencyMs": 149,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/residential-vip-02.webp",
+      "mapPosition": {
+        "x": 593,
+        "y": 563
+      }
+    },
+    {
+      "id": "CAM-RES-07",
+      "zone": "Residential & VIP Zone",
+      "zoneCode": "RES",
+      "name": "Villa street B",
+      "type": "Fisheye 360",
+      "status": "Online",
+      "ip": "10.40.7.26",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 7752,
+      "latencyMs": 146,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/residential-vip-01.webp",
+      "mapPosition": {
+        "x": 673,
+        "y": 567
+      }
+    },
+    {
+      "id": "CAM-RES-08",
+      "zone": "Residential & VIP Zone",
+      "zoneCode": "RES",
+      "name": "Villa street C",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.7.27",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 9392,
+      "latencyMs": 131,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/residential-vip-02.webp",
+      "mapPosition": {
+        "x": 210,
+        "y": 568
+      }
+    },
+    {
+      "id": "CAM-RES-09",
+      "zone": "Residential & VIP Zone",
+      "zoneCode": "RES",
+      "name": "Desert Pearl Villas entry",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.7.28",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 5182,
+      "latencyMs": 141,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/residential-vip-01.webp",
+      "mapPosition": {
+        "x": 459,
+        "y": 575
+      }
+    },
+    {
+      "id": "CAM-RES-10",
+      "zone": "Residential & VIP Zone",
+      "zoneCode": "RES",
+      "name": "Clubhouse",
+      "type": "Fisheye 360",
+      "status": "Online",
+      "ip": "10.40.7.29",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 9101,
+      "latencyMs": 74,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/residential-vip-02.webp",
+      "mapPosition": {
+        "x": 137,
+        "y": 577
+      }
+    },
+    {
+      "id": "CAM-RES-11",
+      "zone": "Residential & VIP Zone",
+      "zoneCode": "RES",
+      "name": "Perimeter fence — north",
+      "type": "Thermal",
+      "status": "Online",
+      "ip": "10.40.7.30",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 5197,
+      "latencyMs": 129,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/residential-vip-01.webp",
+      "mapPosition": {
+        "x": 310,
+        "y": 595
+      }
+    },
+    {
+      "id": "CAM-RES-12",
+      "zone": "Residential & VIP Zone",
+      "zoneCode": "RES",
+      "name": "Perimeter fence — south",
+      "type": "Thermal",
+      "status": "Offline",
+      "ip": "10.40.7.31",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 8982,
+      "latencyMs": 64,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/residential-vip-02.webp",
+      "mapPosition": {
+        "x": 530,
+        "y": 619
+      }
+    },
+    {
+      "id": "CAM-RES-13",
+      "zone": "Residential & VIP Zone",
+      "zoneCode": "RES",
+      "name": "Pool garden",
+      "type": "Fisheye 360",
+      "status": "Online",
+      "ip": "10.40.7.32",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 4883,
+      "latencyMs": 133,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/residential-vip-01.webp",
+      "mapPosition": {
+        "x": 812,
+        "y": 632
+      }
+    },
+    {
+      "id": "CAM-RES-14",
+      "zone": "Residential & VIP Zone",
+      "zoneCode": "RES",
+      "name": "P5 valet parking",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.7.33",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 4696,
+      "latencyMs": 102,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/residential-vip-02.webp",
+      "mapPosition": {
+        "x": 675,
+        "y": 640
+      }
+    },
+    {
+      "id": "CAM-RES-15",
+      "zone": "Residential & VIP Zone",
+      "zoneCode": "RES",
+      "name": "Service lane",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.7.34",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 7098,
+      "latencyMs": 146,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/residential-vip-01.webp",
+      "mapPosition": {
+        "x": 741,
+        "y": 660
+      }
+    },
+    {
+      "id": "CAM-RES-16",
+      "zone": "Residential & VIP Zone",
+      "zoneCode": "RES",
+      "name": "Jogging track",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.7.35",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 5532,
+      "latencyMs": 140,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/residential-vip-02.webp",
+      "mapPosition": {
+        "x": 617,
+        "y": 666
+      }
+    },
+    {
+      "id": "CAM-SPT-01",
+      "zone": "Sports & Leisure Complex",
+      "zoneCode": "SPT",
+      "name": "Stadium bowl",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.8.20",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 5664,
+      "latencyMs": 124,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sports-arena-concert-bowl.webp",
+      "mapPosition": {
+        "x": 1371,
+        "y": 542
+      }
+    },
+    {
+      "id": "CAM-SPT-02",
+      "zone": "Sports & Leisure Complex",
+      "zoneCode": "SPT",
+      "name": "North concourse A",
+      "type": "Dome 4K",
+      "status": "Offline",
+      "ip": "10.40.8.21",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 4513,
+      "latencyMs": 84,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sports-arena-concert-bowl.webp",
+      "mapPosition": {
+        "x": 1201,
+        "y": 543
+      }
+    },
+    {
+      "id": "CAM-SPT-03",
+      "zone": "Sports & Leisure Complex",
+      "zoneCode": "SPT",
+      "name": "North concourse B",
+      "type": "Dome 4K",
+      "status": "Offline",
+      "ip": "10.40.8.22",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 5216,
+      "latencyMs": 62,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sports-arena-concert-bowl.webp",
+      "mapPosition": {
+        "x": 1546,
+        "y": 582
+      }
+    },
+    {
+      "id": "CAM-SPT-04",
+      "zone": "Sports & Leisure Complex",
+      "zoneCode": "SPT",
+      "name": "North concourse C",
+      "type": "Dome 4K",
+      "status": "Offline",
+      "ip": "10.40.8.23",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 8029,
+      "latencyMs": 122,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sports-arena-aerial.webp",
+      "mapPosition": {
+        "x": 1304,
+        "y": 584
+      }
+    },
+    {
+      "id": "CAM-SPT-05",
+      "zone": "Sports & Leisure Complex",
+      "zoneCode": "SPT",
+      "name": "Pitch-side",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.8.24",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 6556,
+      "latencyMs": 141,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sports-stadium-pitch.webp",
+      "mapPosition": {
+        "x": 1482,
+        "y": 606
+      }
+    },
+    {
+      "id": "CAM-SPT-06",
+      "zone": "Sports & Leisure Complex",
+      "zoneCode": "SPT",
+      "name": "Arena aerial",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.8.25",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 8288,
+      "latencyMs": 82,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sports-arena-aerial.webp",
+      "mapPosition": {
+        "x": 1397,
+        "y": 616
+      }
+    },
+    {
+      "id": "CAM-SPT-07",
+      "zone": "Sports & Leisure Complex",
+      "zoneCode": "SPT",
+      "name": "Training pitches",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.8.26",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 7640,
+      "latencyMs": 122,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sports-complex-aerial.webp",
+      "mapPosition": {
+        "x": 1203,
+        "y": 628
+      }
+    },
+    {
+      "id": "CAM-SPT-08",
+      "zone": "Sports & Leisure Complex",
+      "zoneCode": "SPT",
+      "name": "Tennis & padel courts",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.8.27",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 6428,
+      "latencyMs": 115,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sports-padel-tennis-courts.webp",
+      "mapPosition": {
+        "x": 1338,
+        "y": 637
+      }
+    },
+    {
+      "id": "CAM-SPT-09",
+      "zone": "Sports & Leisure Complex",
+      "zoneCode": "SPT",
+      "name": "Aquatic center",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.8.28",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 5408,
+      "latencyMs": 131,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sports-complex-aerial.webp",
+      "mapPosition": {
+        "x": 1530,
+        "y": 653
+      }
+    },
+    {
+      "id": "CAM-SPT-10",
+      "zone": "Sports & Leisure Complex",
+      "zoneCode": "SPT",
+      "name": "Sports parking",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.8.29",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 9457,
+      "latencyMs": 73,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sports-padel-tennis-courts.webp",
+      "mapPosition": {
+        "x": 1267,
+        "y": 669
+      }
+    },
+    {
+      "id": "CAM-SPT-11",
+      "zone": "Sports & Leisure Complex",
+      "zoneCode": "SPT",
+      "name": "Fan zone",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.8.30",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 6180,
+      "latencyMs": 94,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sports-arena-concert-bowl.webp",
+      "mapPosition": {
+        "x": 1416,
+        "y": 721
+      }
+    },
+    {
+      "id": "CAM-SPT-12",
+      "zone": "Sports & Leisure Complex",
+      "zoneCode": "SPT",
+      "name": "Ticket gates",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.8.31",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 3830,
+      "latencyMs": 86,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sports-padel-tennis-courts.webp",
+      "mapPosition": {
+        "x": 1558,
+        "y": 732
+      }
+    },
+    {
+      "id": "CAM-SPT-13",
+      "zone": "Sports & Leisure Complex",
+      "zoneCode": "SPT",
+      "name": "Athletes' entrance",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.8.32",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 7692,
+      "latencyMs": 82,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sports-stadium-pitch.webp",
+      "mapPosition": {
+        "x": 1337,
+        "y": 749
+      }
+    },
+    {
+      "id": "CAM-SPT-14",
+      "zone": "Sports & Leisure Complex",
+      "zoneCode": "SPT",
+      "name": "Broadcast compound",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.8.33",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 7765,
+      "latencyMs": 73,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sports-complex-aerial.webp",
+      "mapPosition": {
+        "x": 1484,
+        "y": 772
+      }
+    },
+    {
+      "id": "CAM-SPT-15",
+      "zone": "Sports & Leisure Complex",
+      "zoneCode": "SPT",
+      "name": "Courts promenade",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.8.34",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 9379,
+      "latencyMs": 64,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sports-padel-tennis-courts.webp",
+      "mapPosition": {
+        "x": 1225,
+        "y": 774
+      }
+    },
+    {
+      "id": "CAM-SPT-16",
+      "zone": "Sports & Leisure Complex",
+      "zoneCode": "SPT",
+      "name": "Stadium roof ring",
+      "type": "Thermal",
+      "status": "Online",
+      "ip": "10.40.8.35",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 7979,
+      "latencyMs": 118,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sports-arena-concert-bowl.webp",
+      "mapPosition": {
+        "x": 1287,
+        "y": 787
+      }
+    },
+    {
+      "id": "CAM-LAG-01",
+      "zone": "Central Lagoon",
+      "zoneCode": "LAG",
+      "name": "Fountain island",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.9.20",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 8862,
+      "latencyMs": 91,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/lagoon-fountain-01.webp",
+      "mapPosition": {
+        "x": 870,
+        "y": 380
+      }
+    },
+    {
+      "id": "CAM-LAG-02",
+      "zone": "Central Lagoon",
+      "zoneCode": "LAG",
+      "name": "North promenade",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.9.21",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 7456,
+      "latencyMs": 110,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/lagoon-fountain-01.webp",
+      "mapPosition": {
+        "x": 1010,
+        "y": 372
+      }
+    },
+    {
+      "id": "CAM-LAG-03",
+      "zone": "Central Lagoon",
+      "zoneCode": "LAG",
+      "name": "South promenade",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.9.22",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 8961,
+      "latencyMs": 79,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/lagoon-boardwalk-02.webp",
+      "mapPosition": {
+        "x": 905,
+        "y": 452
+      }
+    },
+    {
+      "id": "CAM-LAG-04",
+      "zone": "Central Lagoon",
+      "zoneCode": "LAG",
+      "name": "Boardwalk bridge",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.9.23",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 5116,
+      "latencyMs": 100,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/lagoon-boardwalk-02.webp",
+      "mapPosition": {
+        "x": 1080,
+        "y": 425
+      }
+    },
+    {
+      "id": "CAM-LAG-05",
+      "zone": "Central Lagoon",
+      "zoneCode": "LAG",
+      "name": "Fountain show control",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.9.24",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 3840,
+      "latencyMs": 88,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/lagoon-fountain-01.webp",
+      "mapPosition": {
+        "x": 952,
+        "y": 405
+      }
+    },
+    {
+      "id": "CAM-LAG-06",
+      "zone": "Central Lagoon",
+      "zoneCode": "LAG",
+      "name": "Lakeside Café terrace",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.9.25",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 4255,
+      "latencyMs": 130,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/lagoon-boardwalk-02.webp",
+      "mapPosition": {
+        "x": 790,
+        "y": 415
+      }
+    },
+    {
+      "id": "CAM-LAG-07",
+      "zone": "Central Lagoon",
+      "zoneCode": "LAG",
+      "name": "Boat dock",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.9.26",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 4417,
+      "latencyMs": 61,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/lagoon-fountain-01.webp",
+      "mapPosition": {
+        "x": 1110,
+        "y": 400
+      }
+    },
+    {
+      "id": "CAM-LAG-08",
+      "zone": "Central Lagoon",
+      "zoneCode": "LAG",
+      "name": "Pump house (critical)",
+      "type": "Thermal",
+      "status": "Online",
+      "ip": "10.40.9.27",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 7667,
+      "latencyMs": 114,
+      "motionDetection": true,
+      "feedImage": "assets/images/masterplan-night.webp (crop)",
+      "mapPosition": {
+        "x": 1040,
+        "y": 452
+      }
+    },
+    {
+      "id": "CAM-GTE-01",
+      "zone": "Main Gates & Perimeter Roads",
+      "zoneCode": "GTE",
+      "name": "North Gate ANPR",
+      "type": "ANPR",
+      "status": "Online",
+      "ip": "10.40.10.20",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 6241,
+      "latencyMs": 84,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/gates-anpr-barrier.webp",
+      "mapPosition": {
+        "x": 851,
+        "y": 152
+      }
+    },
+    {
+      "id": "CAM-GTE-02",
+      "zone": "Main Gates & Perimeter Roads",
+      "zoneCode": "GTE",
+      "name": "East Gate ANPR",
+      "type": "ANPR",
+      "status": "Online",
+      "ip": "10.40.10.21",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 4967,
+      "latencyMs": 88,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/gates-anpr-barrier.webp",
+      "mapPosition": {
+        "x": 1383,
+        "y": 243
+      }
+    },
+    {
+      "id": "CAM-GTE-03",
+      "zone": "Main Gates & Perimeter Roads",
+      "zoneCode": "GTE",
+      "name": "West Gate ANPR",
+      "type": "ANPR",
+      "status": "Online",
+      "ip": "10.40.10.22",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 8210,
+      "latencyMs": 66,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/gates-nevera-arch.webp",
+      "mapPosition": {
+        "x": 212,
+        "y": 330
+      }
+    },
+    {
+      "id": "CAM-GTE-04",
+      "zone": "Main Gates & Perimeter Roads",
+      "zoneCode": "GTE",
+      "name": "South West Gate ANPR",
+      "type": "ANPR",
+      "status": "Online",
+      "ip": "10.40.10.23",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 5715,
+      "latencyMs": 67,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/gates-anpr-barrier.webp",
+      "mapPosition": {
+        "x": 47,
+        "y": 615
+      }
+    },
+    {
+      "id": "CAM-GTE-05",
+      "zone": "Main Gates & Perimeter Roads",
+      "zoneCode": "GTE",
+      "name": "Main Entrance plaza",
+      "type": "Dome 4K",
+      "status": "Online",
+      "ip": "10.40.10.24",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 5207,
+      "latencyMs": 136,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/gates-main-entrance-aerial.webp",
+      "mapPosition": {
+        "x": 950,
+        "y": 790
+      }
+    },
+    {
+      "id": "CAM-GTE-06",
+      "zone": "Main Gates & Perimeter Roads",
+      "zoneCode": "GTE",
+      "name": "South Gate ANPR",
+      "type": "ANPR",
+      "status": "Online",
+      "ip": "10.40.10.25",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 5338,
+      "latencyMs": 84,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/gates-nevera-arch.webp",
+      "mapPosition": {
+        "x": 1553,
+        "y": 803
+      }
+    },
+    {
+      "id": "CAM-GTE-07",
+      "zone": "Main Gates & Perimeter Roads",
+      "zoneCode": "GTE",
+      "name": "Main Entrance arrival lanes",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.10.26",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 3939,
+      "latencyMs": 70,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/gates-main-entrance-aerial.webp",
+      "mapPosition": {
+        "x": 880,
+        "y": 772
+      }
+    },
+    {
+      "id": "CAM-GTE-08",
+      "zone": "Main Gates & Perimeter Roads",
+      "zoneCode": "GTE",
+      "name": "Main Entrance roundabout",
+      "type": "Bullet AI",
+      "status": "Online",
+      "ip": "10.40.10.27",
+      "resolution": "1920×1080",
+      "fps": 25,
+      "bitrateKbps": 3778,
+      "latencyMs": 69,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/gates-main-entrance-aerial.webp",
+      "mapPosition": {
+        "x": 1010,
+        "y": 700
+      }
+    },
+    {
+      "id": "CAM-GTE-09",
+      "zone": "Main Gates & Perimeter Roads",
+      "zoneCode": "GTE",
+      "name": "Ring road — north-west",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.10.28",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 4451,
+      "latencyMs": 124,
+      "motionDetection": true,
+      "feedImage": "assets/images/masterplan-night.webp (crop)",
+      "mapPosition": {
+        "x": 500,
+        "y": 203
+      }
+    },
+    {
+      "id": "CAM-GTE-10",
+      "zone": "Main Gates & Perimeter Roads",
+      "zoneCode": "GTE",
+      "name": "Ring road — east",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.10.29",
+      "resolution": "3840×2160",
+      "fps": 30,
+      "bitrateKbps": 5460,
+      "latencyMs": 139,
+      "motionDetection": true,
+      "feedImage": "assets/images/masterplan-night.webp (crop)",
+      "mapPosition": {
+        "x": 1640,
+        "y": 600
+      }
+    },
+    {
+      "id": "CAM-GTE-11",
+      "zone": "Main Gates & Perimeter Roads",
+      "zoneCode": "GTE",
+      "name": "Ring road — south",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.10.30",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 3895,
+      "latencyMs": 119,
+      "motionDetection": true,
+      "feedImage": "assets/images/masterplan-night.webp (crop)",
+      "mapPosition": {
+        "x": 1300,
+        "y": 818
+      }
+    },
+    {
+      "id": "CAM-GTE-12",
+      "zone": "Main Gates & Perimeter Roads",
+      "zoneCode": "GTE",
+      "name": "Ring road — west",
+      "type": "PTZ 30×",
+      "status": "Offline",
+      "ip": "10.40.10.31",
+      "resolution": "3840×2160",
+      "fps": 25,
+      "bitrateKbps": 7357,
+      "latencyMs": 139,
+      "motionDetection": true,
+      "feedImage": "assets/images/masterplan-night.webp (crop)",
+      "mapPosition": {
+        "x": 38,
+        "y": 540
+      }
+    },
+    {
+      "id": "CAM-GTE-13",
+      "zone": "Main Gates & Perimeter Roads",
+      "zoneCode": "GTE",
+      "name": "Hadayek Al Ahram Rd junction",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.10.32",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 6373,
+      "latencyMs": 137,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/gates-main-entrance-aerial.webp",
+      "mapPosition": {
+        "x": 300,
+        "y": 690
+      }
+    },
+    {
+      "id": "CAM-GTE-14",
+      "zone": "Main Gates & Perimeter Roads",
+      "zoneCode": "GTE",
+      "name": "Desert Road interchange",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.10.33",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 5472,
+      "latencyMs": 124,
+      "motionDetection": true,
+      "feedImage": "assets/images/masterplan-night.webp (crop)",
+      "mapPosition": {
+        "x": 1560,
+        "y": 385
+      }
+    },
+    {
+      "id": "CAM-GTE-15",
+      "zone": "Main Gates & Perimeter Roads",
+      "zoneCode": "GTE",
+      "name": "Sound & Light show approach",
+      "type": "PTZ 30×",
+      "status": "Online",
+      "ip": "10.40.10.34",
+      "resolution": "1920×1080",
+      "fps": 30,
+      "bitrateKbps": 5662,
+      "latencyMs": 118,
+      "motionDetection": true,
+      "feedImage": "assets/cameras/sound-light-pyramids-hologram.webp",
+      "mapPosition": {
+        "x": 405,
+        "y": 192
+      }
+    }
+  ]
+}

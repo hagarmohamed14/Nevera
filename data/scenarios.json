@@ -1,0 +1,494 @@
+{
+  "note": "Live scenarios available from the Scenarios button. atPercent = point in the scenario timeline when the alert fires.",
+  "scenarios": [
+    {
+      "id": "concert",
+      "name": "Arena concert surge",
+      "durationSec": 95,
+      "description": "A sold-out arena show pulls 6,000 extra fans into Sports & Leisure. Crowds, traffic, parking and power all react.",
+      "affects": [
+        "Crowds",
+        "Traffic",
+        "Parking",
+        "Power",
+        "CCTV"
+      ],
+      "phases": [
+        "Doors open",
+        "Crowd peak",
+        "Finale & egress"
+      ],
+      "timeline": [
+        {
+          "atPercent": 2,
+          "severity": "info",
+          "title": "Arena doors open: sold-out show",
+          "detail": "6,200 extra ticket holders expected at Sports & Leisure within 40 min. Shuttle frequency doubled on S-routes.",
+          "module": "events",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 24,
+          "severity": "warn",
+          "title": "Ticket-gate queues above 12 min",
+          "detail": "Opening 4 extra lanes at Arena gates B–E; stewards redeployed from the Exhibition Center.",
+          "module": "transport",
+          "cctvEvent": {
+            "camera": "CAM-SPT-12",
+            "type": "Group / crowd forming",
+            "severity": "info"
+          }
+        },
+        {
+          "atPercent": 42,
+          "severity": "crit",
+          "title": "Crowd density: Arena north concourse",
+          "detail": "Density 4.1 people/m² near concourse A. One-way flow and holding pens activated; CCTV analytics tracking.",
+          "module": "security",
+          "cctvEvent": {
+            "camera": "CAM-SPT-11",
+            "type": "Crowd density high",
+            "severity": "warn"
+          }
+        },
+        {
+          "atPercent": 72,
+          "severity": "info",
+          "title": "Finale fireworks over the Arena",
+          "detail": "Pyrotechnics window 3 min. Drone patrol D-02 holding at 120 m outside the show box.",
+          "module": "events",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 88,
+          "severity": "ok",
+          "title": "Egress plan complete",
+          "detail": "Arena cleared in 24 min; Hadayek Rd signal plan B reverting to normal.",
+          "module": "transport",
+          "cctvEvent": null
+        }
+      ]
+    },
+    {
+      "id": "heat",
+      "name": "Heatwave 46 °C",
+      "durationSec": 90,
+      "description": "An extreme-heat day. Cooling load and water demand spike while visitors move into air-conditioned venues.",
+      "affects": [
+        "Weather",
+        "Cooling load",
+        "Water",
+        "Visitor flow"
+      ],
+      "phases": [
+        "Temperature rising",
+        "Peak heat",
+        "Cooling down"
+      ],
+      "timeline": [
+        {
+          "atPercent": 3,
+          "severity": "warn",
+          "title": "Extreme heat advisory: 46 °C",
+          "detail": "Heat index above 50 °C on open plazas from 12:00–16:00. Outdoor shows rescheduled to evening.",
+          "module": "environment",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 22,
+          "severity": "warn",
+          "title": "Chiller plant at 96% of capacity",
+          "detail": "District cooling loop at full duty; BESS peak-shaving and pre-cooling of hotels engaged.",
+          "module": "energy",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 36,
+          "severity": "info",
+          "title": "Cooling measures activated",
+          "detail": "Misting fans, shaded queues and free water stations deployed across 14 outdoor queues. Medical teams pre-positioned.",
+          "module": "visitors",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 90,
+          "severity": "ok",
+          "title": "Heat advisory lifted",
+          "detail": "Temperatures easing; outdoor programme back on schedule.",
+          "module": "environment",
+          "cctvEvent": null
+        }
+      ]
+    },
+    {
+      "id": "outage",
+      "name": "Grid outage: islanded mode",
+      "durationSec": 85,
+      "description": "The 66 kV utility feed trips. Solar, the 30 MWh battery and standby gensets keep NEVERA running while non-critical loads are shed.",
+      "affects": [
+        "Grid",
+        "Battery",
+        "Load shedding",
+        "Lighting"
+      ],
+      "phases": [
+        "Feed lost · switchover",
+        "Islanded operation",
+        "Resynchronising"
+      ],
+      "timeline": [
+        {
+          "atPercent": 1,
+          "severity": "crit",
+          "title": "Utility grid feed lost: 66 kV incomer",
+          "detail": "NEVERA islanded in 180 ms. Battery and solar carrying the site; 2 × 2 MW gensets on standby.",
+          "module": "energy",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 12,
+          "severity": "warn",
+          "title": "Load shedding stage 1 active",
+          "detail": "Non-critical HVAC set-points +2 °C, façade lighting and fountain pumps paused. Life-safety loads protected.",
+          "module": "energy",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 20,
+          "severity": "info",
+          "title": "CCTV & security on UPS",
+          "detail": "All online cameras and access control running on UPS. No video lost.",
+          "module": "security",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 88,
+          "severity": "ok",
+          "title": "Grid restored: resynchronised",
+          "detail": "Utility feed back; battery recharge scheduled off-peak. Shed loads restored in 3 stages.",
+          "module": "energy",
+          "cctvEvent": null
+        }
+      ]
+    },
+    {
+      "id": "sand",
+      "name": "Khamsin sandstorm",
+      "durationSec": 95,
+      "description": "A desert khamsin cuts visibility to 600 m. Outdoor rides pause, solar output drops and cameras lose clarity.",
+      "affects": [
+        "Air quality",
+        "Visibility",
+        "Solar",
+        "Rides",
+        "CCTV"
+      ],
+      "phases": [
+        "Dust front arriving",
+        "Storm peak",
+        "Clearing"
+      ],
+      "timeline": [
+        {
+          "atPercent": 3,
+          "severity": "warn",
+          "title": "Khamsin sandstorm warning",
+          "detail": "Gusts to 58 km/h and visibility down to 600 m for ~2 h. Outdoor operations on standby.",
+          "module": "environment",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 20,
+          "severity": "warn",
+          "title": "Outdoor rides & Sky Wheel suspended",
+          "detail": "Outdoor rides paused; guests guided to indoor attractions and the Exhibition Center.",
+          "module": "visitors",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 32,
+          "severity": "warn",
+          "title": "CCTV visibility degraded",
+          "detail": "Dust haze on outdoor cameras. Analytics switched to thermal fusion where available.",
+          "module": "security",
+          "cctvEvent": {
+            "camera": "CAM-GTE-09",
+            "type": "Camera tamper / blur",
+            "severity": "warn"
+          }
+        },
+        {
+          "atPercent": 45,
+          "severity": "info",
+          "title": "Solar output down 60%",
+          "detail": "Dust attenuation and panel soiling; robotic dry-cleaning scheduled after the storm.",
+          "module": "energy",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 90,
+          "severity": "ok",
+          "title": "Sandstorm clearing",
+          "detail": "Visibility recovering above 5 km; rides re-opening after inspection.",
+          "module": "environment",
+          "cctvEvent": null
+        }
+      ]
+    },
+    {
+      "id": "intrusion",
+      "name": "Perimeter intrusion: VIP zone",
+      "durationSec": 80,
+      "description": "A fence sensor trips on the Residential & VIP perimeter. CCTV tracks the subject while patrols converge.",
+      "affects": [
+        "CCTV",
+        "Patrols",
+        "Access control"
+      ],
+      "phases": [
+        "Breach detected",
+        "Tracking & response",
+        "Area secured"
+      ],
+      "timeline": [
+        {
+          "atPercent": 2,
+          "severity": "crit",
+          "title": "Perimeter breach: Residential & VIP fence",
+          "detail": "Fence sensor FZ-07 tripped. CAM-RES-11 tracking 1 person heading towards the villas.",
+          "module": "security",
+          "cctvEvent": {
+            "camera": "CAM-RES-11",
+            "type": "Restricted area intrusion",
+            "severity": "crit"
+          }
+        },
+        {
+          "atPercent": 18,
+          "severity": "info",
+          "title": "3 patrol units dispatched",
+          "detail": "Units P-04, P-09 and K9-2 en route, ETA 90 s. Villa access lock-down engaged.",
+          "module": "security",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 45,
+          "severity": "warn",
+          "title": "Subject tracked across 3 cameras",
+          "detail": "Re-identification match CAM-RES-04 → CAM-RES-07. Last seen near villa cluster C.",
+          "module": "security",
+          "cctvEvent": {
+            "camera": "CAM-RES-07",
+            "type": "Loitering > 5 min",
+            "severity": "warn"
+          }
+        },
+        {
+          "atPercent": 80,
+          "severity": "ok",
+          "title": "Intruder intercepted: area secured",
+          "detail": "Subject handed to site police. Fence segment FZ-07 under inspection.",
+          "module": "security",
+          "cctvEvent": null
+        }
+      ]
+    },
+    {
+      "id": "vip",
+      "name": "VIP motorcade arrival",
+      "durationSec": 80,
+      "description": "A head-of-state motorcade enters through the Hadayek Gate to the Royal hotel under a rolling road closure.",
+      "affects": [
+        "Traffic",
+        "Gates",
+        "Security"
+      ],
+      "phases": [
+        "Inbound on Hadayek Rd",
+        "Through the gate",
+        "Arrived"
+      ],
+      "timeline": [
+        {
+          "atPercent": 2,
+          "severity": "info",
+          "title": "VIP motorcade inbound",
+          "detail": "Convoy of 7 vehicles on Hadayek Al Ahram Rd, ETA 4 min. Hadayek Gate VIP lane reserved.",
+          "module": "transport",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 15,
+          "severity": "warn",
+          "title": "Rolling closure on Hadayek Al Ahram Rd",
+          "detail": "Traffic held for 12 min; signage diverting to the Giza Gate (P1).",
+          "module": "transport",
+          "cctvEvent": {
+            "camera": "CAM-GTE-06",
+            "type": "Vehicle detected",
+            "severity": "info"
+          }
+        },
+        {
+          "atPercent": 50,
+          "severity": "info",
+          "title": "Motorcade through Hadayek Gate",
+          "detail": "ANPR verified 7/7 plates; ceremonial route on the central axis secured.",
+          "module": "security",
+          "cctvEvent": {
+            "camera": "CAM-GTE-05",
+            "type": "Vehicle detected",
+            "severity": "info"
+          }
+        },
+        {
+          "atPercent": 86,
+          "severity": "ok",
+          "title": "VIP arrived: Royal suite secured",
+          "detail": "Closure lifted and traffic recovering. Protocol team on standby for departure.",
+          "module": "hotels",
+          "cctvEvent": null
+        }
+      ]
+    },
+    {
+      "id": "leak",
+      "name": "Water main leak",
+      "durationSec": 80,
+      "description": "A DN400 water main bursts under the Retail & Dining District. Smart meters spot the loss, valves isolate it and a crew repairs it.",
+      "affects": [
+        "Water",
+        "Pressure",
+        "Valves",
+        "Field crew"
+      ],
+      "phases": [
+        "Leak detected",
+        "Isolation & repair",
+        "Restored"
+      ],
+      "timeline": [
+        {
+          "atPercent": 2,
+          "severity": "warn",
+          "title": "Pressure drop on DN400 main: Retail District",
+          "detail": "Smart meters show 22% unaccounted flow; pressure falling to 2.6 bar near valve V-14.",
+          "module": "water",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 28,
+          "severity": "info",
+          "title": "Valve V-14 closed automatically",
+          "detail": "Section isolated in 40 s and supply rerouted through the ring main. 6 restaurants on reduced pressure.",
+          "module": "water",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 45,
+          "severity": "info",
+          "title": "Repair crew W-3 on site",
+          "detail": "Excavation started; estimated repair time 2 h.",
+          "module": "maintenance",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 85,
+          "severity": "ok",
+          "title": "Water main restored",
+          "detail": "Pressure back to 4.3 bar; 38 m³ lost and logged to the water balance.",
+          "module": "water",
+          "cctvEvent": null
+        }
+      ]
+    },
+    {
+      "id": "medical",
+      "name": "Medical emergency",
+      "durationSec": 75,
+      "description": "A visitor collapses in the Entertainment Park. First responders and ambulance AMB-2 are dispatched while CCTV guides the crew.",
+      "affects": [
+        "Emergency",
+        "CCTV",
+        "Ambulance"
+      ],
+      "phases": [
+        "Call received",
+        "Response & treatment",
+        "Transfer"
+      ],
+      "timeline": [
+        {
+          "atPercent": 2,
+          "severity": "crit",
+          "title": "Medical emergency: Entertainment Park",
+          "detail": "Visitor collapsed near the Sky Wheel queue. First-aid team F-1 on scene in 90 s.",
+          "module": "security",
+          "cctvEvent": {
+            "camera": "CAM-ENT-02",
+            "type": "Group / crowd forming",
+            "severity": "info"
+          }
+        },
+        {
+          "atPercent": 10,
+          "severity": "info",
+          "title": "Ambulance AMB-2 dispatched",
+          "detail": "Service road cleared; ETA 3 min.",
+          "module": "transport",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 50,
+          "severity": "info",
+          "title": "Patient stabilised on scene",
+          "detail": "Medics on site; stewards diverting the queue around the area.",
+          "module": "security",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 90,
+          "severity": "ok",
+          "title": "Patient at NEVERA Medical Center",
+          "detail": "Handover complete and incident report filed.",
+          "module": "security",
+          "cctvEvent": null
+        }
+      ]
+    },
+    {
+      "id": "fireworks",
+      "name": "Lagoon fireworks show",
+      "durationSec": 60,
+      "description": "A fountain and fireworks show over the Central Lagoon draws spectators to the waterfront.",
+      "affects": [
+        "Crowds",
+        "Entertainment",
+        "Fountain"
+      ],
+      "phases": [
+        "Crowd gathering",
+        "Show",
+        "Dispersal"
+      ],
+      "timeline": [
+        {
+          "atPercent": 2,
+          "severity": "info",
+          "title": "Fireworks show at the Central Lagoon",
+          "detail": "Fountain show and fireworks start in 2 min. Promenade lighting dimmed; drones holding outside the show box.",
+          "module": "events",
+          "cctvEvent": null
+        },
+        {
+          "atPercent": 88,
+          "severity": "ok",
+          "title": "Fireworks show complete",
+          "detail": "Spectators dispersing via the north and south promenades.",
+          "module": "events",
+          "cctvEvent": null
+        }
+      ]
+    }
+  ]
+}

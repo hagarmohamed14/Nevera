@@ -1,0 +1,99 @@
+{
+  "note": "Example KPI snapshot at export time (simulated). The dashboard computes these live in the browser.",
+  "generated": "2026-12-01T16:00:30.977 Cairo (simulated)",
+  "visitorsInside": 19903,
+  "visitorsToday": 32802,
+  "hotelOccupancy": 0.822,
+  "powerDemandMW": 23.56,
+  "solarMW": 4.58,
+  "gridImportMW": 18.98,
+  "batteryCharge": 0.506,
+  "waterFlowM3h": 286,
+  "revenueTodayUSD": 1390585,
+  "weather": {
+    "tempC": 23.7,
+    "humidity": 42,
+    "windKmh": 15,
+    "aqi": 126,
+    "pm10": 108
+  },
+  "zones": [
+    {
+      "id": "park",
+      "name": "NEVERA Entertainment Park",
+      "visitors": 5230,
+      "capacity": 9500,
+      "utilisation": 0.551
+    },
+    {
+      "id": "hotels",
+      "name": "Luxury Hotels & Resorts",
+      "visitors": 2918,
+      "capacity": 7000,
+      "utilisation": 0.417
+    },
+    {
+      "id": "conf",
+      "name": "Conference & Convention Center",
+      "visitors": 1698,
+      "capacity": 8000,
+      "utilisation": 0.212
+    },
+    {
+      "id": "lake",
+      "name": "Central Lake & Fountain Plaza",
+      "visitors": 1223,
+      "capacity": 5000,
+      "utilisation": 0.245
+    },
+    {
+      "id": "media",
+      "name": "Media Production City",
+      "visitors": 612,
+      "capacity": 2500,
+      "utilisation": 0.245
+    },
+    {
+      "id": "retail",
+      "name": "Retail & Dining District",
+      "visitors": 2691,
+      "capacity": 9000,
+      "utilisation": 0.299
+    },
+    {
+      "id": "expo",
+      "name": "Exhibition Center",
+      "visitors": 1431,
+      "capacity": 6000,
+      "utilisation": 0.239
+    },
+    {
+      "id": "cultural",
+      "name": "Cultural Village & Crafts Souq",
+      "visitors": 898,
+      "capacity": 2000,
+      "utilisation": 0.449
+    },
+    {
+      "id": "res",
+      "name": "Residential & VIP Zone",
+      "visitors": 764,
+      "capacity": 1800,
+      "utilisation": 0.424
+    },
+    {
+      "id": "sports",
+      "name": "Sports & Leisure Complex",
+      "visitors": 2165,
+      "capacity": 7000,
+      "utilisation": 0.309
+    },
+    {
+      "id": "sl",
+      "name": "Sound & Light Show Area",
+      "visitors": 6,
+      "capacity": 2500,
+      "utilisation": 0.002
+    }
+  ]
+}
